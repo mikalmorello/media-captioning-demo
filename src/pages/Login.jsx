@@ -5,7 +5,7 @@ export default function Login({ onEnter }) {
   usePageTitle('Welcome')
   return (
     <div className="login-page">
-      <header className="header header--login"><Logo /></header>
+      <header className="header header--login"><Logo /><span className="header__beta">Beta</span></header>
       <main id="maincontent" className="login">
         <section className="login__section login__section--intro">
           <h1 className="login__title">Accessible Media Analytics</h1>

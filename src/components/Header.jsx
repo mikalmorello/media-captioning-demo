@@ -17,7 +17,7 @@ export default function Header({ onLeave }) {
   return (
     <header className={`header header--${open ? 'open' : 'closed'}`}>
       <div className="header__container">
-        <div className="header__logo"><Link to="/"><Logo /></Link></div>
+        <div className="header__logo"><Link to="/"><Logo /></Link><span className="header__beta">Beta</span></div>
         <button type="button" className="header__toggle" aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? 'Collapse' : 'Expand'}<span className="visually-hidden"> sidebar</span>
         </button>

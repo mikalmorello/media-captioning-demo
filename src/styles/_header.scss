@@ -279,3 +279,17 @@
     transform: rotate(-45deg) translateY(0) translateX(0)
 }
 
+
+// Beta tag beside the logo until the site runs on live data.
+.header__beta {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 1px 6px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  vertical-align: top;
+}

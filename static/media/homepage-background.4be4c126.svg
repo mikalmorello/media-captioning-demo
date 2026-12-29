@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1205px" height="1517px" viewBox="0 0 1205 1517" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 62 (91390) - https://sketch.com -->
+    <title>Background pattern</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="0.133329075" y="0.393131666" width="1213.05216" height="1516.31521"></rect>
+    </defs>
+    <g id="Version-2" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Platforms-Copy" transform="translate(-235.000000, -1.000000)">
+            <g id="Main" transform="translate(32.000000, 1.000000)">
+                <g id="Background-pattern" transform="translate(203.000000, 0.000000)">
+                    <mask id="mask-2" fill="white">
+                        <use xlink:href="#path-1"></use>
+                    </mask>
+                    <g id="Mask"></g>
+                    <rect id="Rectangle" mask="url(#mask-2)" x="-7.81450666" y="0.393131666" width="1221" height="1524"></rect>
+                    <rect id="Rectangle" stroke-opacity="0.329053759" stroke="#979797" mask="url(#mask-2)" x="-7.09475084" y="-6.79166301" width="32" height="1531"></rect>
+                    <polyline id="Path-4" stroke-opacity="0.25" stroke="#979797" mask="url(#mask-2)" points="-503.753607 935.454175 279.809245 1286.99711 265.48849 1376.71243 414.377738 1376.71243 453.343096 1455.21333 528.921932 1516.70834"></polyline>
+                    <rect id="Rectangle" stroke-opacity="0.329053759" stroke="#979797" mask="url(#mask-2)" x="499.332552" y="1149.9231" width="713.352941" height="610.580466"></rect>
+                    <rect id="Rectangle" stroke-opacity="0.329053759" stroke="#979797" mask="url(#mask-2)" x="-6.85279745" y="-6.52640218" width="426" height="618"></rect>
+                    <rect id="Rectangle" stroke-opacity="0.329053759" stroke="#979797" mask="url(#mask-2)" x="573.463518" y="265.405895" width="745.36404" height="1266"></rect>
+                    <circle id="Oval" stroke-opacity="0.25" stroke="#979797" mask="url(#mask-2)" cx="125.229334" cy="1568.77902" r="213.890122"></circle>
+                    <polyline id="Path-3" stroke-opacity="0.25" stroke="#979797" mask="url(#mask-2)" points="528.921932 -87.5979026 279.809245 150.339858 430.598368 766.974708 673.208801 389.580701 1194.38945 611.973598 1194.38945 462.026872 946.145538 -133.890269"></polyline>
+                    <polyline id="Path-3" stroke-opacity="0.25" stroke="#979797" mask="url(#mask-2)" points="1219.68775 1027.236 970.57506 1265.17376 1121.36418 1881.80861 1363.97462 1504.4146 1885.15526 1726.8075 1885.15526 1576.86077 1636.91135 980.943631"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

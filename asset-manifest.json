@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/media-captioning-demo/static/css/main.88980f97.chunk.css",
+    "main.js": "/media-captioning-demo/static/js/main.a933af37.chunk.js",
+    "runtime-main.js": "/media-captioning-demo/static/js/runtime-main.fce86db1.js",
+    "static/css/2.5f1587a0.chunk.css": "/media-captioning-demo/static/css/2.5f1587a0.chunk.css",
+    "static/js/2.7feceb93.chunk.js": "/media-captioning-demo/static/js/2.7feceb93.chunk.js",
+    "index.html": "/media-captioning-demo/index.html",
+    "static/js/2.7feceb93.chunk.js.LICENSE.txt": "/media-captioning-demo/static/js/2.7feceb93.chunk.js.LICENSE.txt",
+    "static/media/link-app.scss": "/media-captioning-demo/static/media/dots-bg.2cc65a07.svg",
+    "static/media/additionalstats.scss": "/media-captioning-demo/static/media/homepage-background.4be4c126.svg",
+    "static/media/400.css": "/media-captioning-demo/static/media/montserrat-vietnamese-400-normal.8f3f4c99.woff2",
+    "static/media/login.scss": "/media-captioning-demo/static/media/login-background.7e9a714d.svg",
+    "static/media/500.css": "/media-captioning-demo/static/media/montserrat-vietnamese-500-normal.0f3d20ba.woff2",
+    "static/media/600.css": "/media-captioning-demo/static/media/montserrat-vietnamese-600-normal.702a2b92.woff2",
+    "static/media/700.css": "/media-captioning-demo/static/media/montserrat-vietnamese-700-normal.810d24ff.woff2",
+    "static/media/loader.scss": "/media-captioning-demo/static/media/wave-loader-3.1927b381.svg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.fce86db1.js",
+    "static/css/2.5f1587a0.chunk.css",
+    "static/js/2.7feceb93.chunk.js",
+    "static/css/main.88980f97.chunk.css",
+    "static/js/main.a933af37.chunk.js"
+  ]
+}

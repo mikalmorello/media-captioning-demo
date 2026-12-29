@@ -1,0 +1,44 @@
+/* Loader Module */
+
+// Animation Keyframes
+@keyframes wave {
+	0% {
+		background-position: 0 0;
+	}
+	100% {
+		background-position: 8.5rem 0;
+	}
+}
+
+// Loader Container
+.loader-container {
+	align-items: center;
+	border: 2px solid black;
+	display: flex;
+	height: 6.25rem;
+	justify-content: center;
+	left: 50%;
+	overflow: hidden;
+	padding: 1.5rem;
+	position: fixed;
+	top: 30%;
+	transform: translate(-50%, -30%);
+	width: 100px;
+}
+
+// Loader
+.loader {
+	animation: 5s wave linear infinite;
+	background: url('/media/wave-loader-3.svg') repeat-x 0%;
+	
+	height: 2.875rem;
+	margin:2rem auto;
+	position:relative;
+	width:8.5rem;
+	&::before{
+		content:"";
+		background:linear-gradient(90deg, rgba(#fff,0) 25%, rgba(#fff,1) 75%);
+		height:100%;
+		width:100%;
+	}
+}

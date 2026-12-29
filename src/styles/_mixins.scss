@@ -1,0 +1,52 @@
+/* Mixins */
+
+
+// Buttons
+@mixin button(){
+	border-radius: 1rem;
+	padding: .75rem 1rem;
+}
+
+// Visibility hidden
+@mixin visually-hidden(){
+	border:0;
+	clip: rect(1px, 1px, 1px, 1px);
+	height: 1px;
+	overflow: hidden;
+	padding:0;
+  position: absolute;
+  width: 1px;
+}
+
+// Link
+@mixin link(){
+  background-image: linear-gradient(120deg, #84fab0 0%, #84fab0 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 0.01em;
+  background-position: 0 88%;
+  transition: background-size 0.25s ease-in;
+  &:hover, &:focus, &:active {
+    background-size: 100% 88%;
+  }
+}
+
+// Breakpoints
+@mixin breakpoint($breakpoint) {
+  @if $breakpoint == "mobile" {
+    @media (min-width: 767px) {
+      @content;
+    }
+  }
+
+  @else if $breakpoint == "tablet" {
+    @media (min-width: 1024px) {
+      @content;
+    }
+  }
+
+  @else if $breakpoint == "desktop" {
+    @media (min-width: 1400px) {
+      @content;
+    }
+  }
+}

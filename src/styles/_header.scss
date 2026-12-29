@@ -280,16 +280,14 @@
 }
 
 
-// Beta tag beside the logo until the site runs on live data.
+// A quiet "beta" tucked by the name, as on Stereotype.
 .header__beta {
-  display: inline-block;
-  margin-left: 0.5rem;
-  padding: 1px 6px;
-  border: 1px solid currentColor;
-  border-radius: 3px;
-  font-size: 0.65rem;
+  align-self: flex-start;
+  margin-left: 2px;
+  color: #777;
+  font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.08em;
+  line-height: 1;
   text-transform: uppercase;
-  vertical-align: top;
 }
